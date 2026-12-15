@@ -1,5 +1,5 @@
 \documentclass[UTF8]{ctexart}
-
+\usepackage{graphicx}
 \title{我的LaTeX学习笔记}
 \author{VismaVVV}
 \date{\today}
@@ -7,7 +7,13 @@
 \begin{document}
 
 \maketitle
+\tableofcontents
+\newpage
 
+\begin{abstract}
+    本文介绍了使用LaTeX排版论文的基础方法，
+\end{abstract}
+关键词：LaTeX；论文排版；数学公式
 \section{第一章}
 \subsection{学习目标}
 \textbf{加粗文字}
@@ -73,4 +79,44 @@ x^{10}+y^2=1
     \label{eq:add}
 \end{equation}
 公式（\ref{eq:add}）引用了加法公式
+
+\subsection{实验方法}
+\label{sec:method}
+第 \ref{sec:method} 节介绍了实验方法。
+
+\subsection{实验数据}
+
+\begin{table}
+    \centering
+    \caption{实验数据}
+    \label{tab:experiment}
+    \begin{tabular}{|l|c|r|}
+    \hline
+    项目 & 数值 & 单位 \\
+    \hline
+    温度 & 25 &  $^\circ\mathrm{C}$ \\
+    \hline
+    时间 & 10 & min \\
+    \hline
+    \end{tabular}
+\end{table}
+实验数据见表\ref{tab:experiment}
+
+LaTeX 可以\textbf{帮助我们}写论文。
+
+张三介绍了 LaTeX 的基础知识\cite{zhangsan2024}。
+本文使用 LaTeX 排版\footnote{本文使用 XeLaTeX 编译}
+
+
+\subsection{图片}
+\begin{figure}
+    \centering
+    \caption{实验装置}
+    \label{fig:setup}
+    \includegraphics[width=0.6\textwidth]{icon_cream_1024.png}
+\end{figure}
+\begin{thebibliography}{1}
+    \bibitem{zhangsan2024}
+    张三. \textit{LaTeX 入门}. 北京：科学出版社，2024.
+\end{thebibliography}
 \end{document}
